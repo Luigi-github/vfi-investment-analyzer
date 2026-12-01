@@ -2514,3 +2514,91 @@
 2026-11-28 04:54:50,734 INFO Completed PFGRUPSURA.CL
 2026-11-28 04:54:51,261 INFO Liquidity exclusions: 7
 2026-11-28 04:54:51,261 INFO Rankings saved to reports/colombia_three_rankings
+2026-12-01 12:03:05,371 INFO Universe contains 28 symbols
+2026-12-01 12:03:05,371 INFO Yahoo download ECOPETROL.CL attempt 1/3
+2026-12-01 12:03:05,424 WARNING ECOPETROL.CL attempt 1 failed: Too Many Requests. Rate limited. Try after a while.
+2026-12-01 12:03:08,425 INFO Yahoo download ECOPETROL.CL attempt 2/3
+2026-12-01 12:03:08,755 WARNING ECOPETROL.CL: repaired 345 inconsistent OHLC sessions (7.02%)
+2026-12-01 12:03:09,632 INFO Completed ECOPETROL.CL
+2026-12-01 12:03:10,133 INFO Yahoo download CIBEST.CL attempt 1/3
+2026-12-01 12:03:10,405 WARNING CIBEST.CL: repaired 393 inconsistent OHLC sessions (5.63%)
+2026-12-01 12:03:11,647 INFO Completed CIBEST.CL
+2026-12-01 12:03:12,147 INFO Yahoo download CIB attempt 1/3
+2026-12-01 12:03:12,657 INFO Excluded CIB by liquidity filter: Illiquid: average monthly daily traded value COP 29,307,340 (minimum 300,000,000); active sessions 100.0% (minimum 70%); months 3
+2026-12-01 12:03:12,657 INFO Yahoo download ISA.CL attempt 1/3
+2026-12-01 12:03:12,925 WARNING ISA.CL: repaired 282 inconsistent OHLC sessions (4.30%)
+2026-12-01 12:03:14,106 INFO Completed ISA.CL
+2026-12-01 12:03:14,606 INFO Yahoo download MINEROS.CL attempt 1/3
+2026-12-01 12:03:14,921 WARNING MINEROS.CL: repaired 572 inconsistent OHLC sessions (8.74%)
+2026-12-01 12:03:16,099 INFO Completed MINEROS.CL
+2026-12-01 12:03:16,599 INFO Yahoo download GRUPOARGOS.CL attempt 1/3
+2026-12-01 12:03:16,877 WARNING GRUPOARGOS.CL: repaired 346 inconsistent OHLC sessions (4.96%)
+2026-12-01 12:03:18,165 INFO Completed GRUPOARGOS.CL
+2026-12-01 12:03:18,665 INFO Yahoo download CEMARGOS.CL attempt 1/3
+2026-12-01 12:03:18,967 WARNING CEMARGOS.CL: repaired 363 inconsistent OHLC sessions (5.20%)
+2026-12-01 12:03:20,206 INFO Completed CEMARGOS.CL
+2026-12-01 12:03:20,706 INFO Yahoo download NUTRESA.CL attempt 1/3
+2026-12-01 12:03:20,947 WARNING NUTRESA.CL: repaired 448 inconsistent OHLC sessions (9.16%)
+2026-12-01 12:03:20,965 INFO Excluded NUTRESA.CL by liquidity filter: Illiquid: average monthly daily traded value COP 79,743,743 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:20,965 INFO Yahoo download BOGOTA.CL attempt 1/3
+2026-12-01 12:03:21,267 WARNING BOGOTA.CL: repaired 517 inconsistent OHLC sessions (7.41%)
+2026-12-01 12:03:22,502 INFO Completed BOGOTA.CL
+2026-12-01 12:03:23,002 INFO Yahoo download CELSIA.CL attempt 1/3
+2026-12-01 12:03:23,324 WARNING CELSIA.CL: repaired 466 inconsistent OHLC sessions (6.68%)
+2026-12-01 12:03:24,552 INFO Completed CELSIA.CL
+2026-12-01 12:03:25,052 INFO Yahoo download CONCONCRET.CL attempt 1/3
+2026-12-01 12:03:25,300 WARNING CONCONCRET.CL: repaired 493 inconsistent OHLC sessions (11.99%)
+2026-12-01 12:03:25,316 INFO Excluded CONCONCRET.CL by liquidity filter: Illiquid: average monthly daily traded value COP 262,580,375 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:25,316 INFO Yahoo download CORFICOLCF.CL attempt 1/3
+2026-12-01 12:03:25,611 WARNING CORFICOLCF.CL: repaired 397 inconsistent OHLC sessions (7.81%)
+2026-12-01 12:03:26,568 INFO Completed CORFICOLCF.CL
+2026-12-01 12:03:27,068 INFO Yahoo download EXITO.CL attempt 1/3
+2026-12-01 12:03:27,369 WARNING EXITO.CL: repaired 393 inconsistent OHLC sessions (8.03%)
+2026-12-01 12:03:28,249 INFO Completed EXITO.CL
+2026-12-01 12:03:28,750 INFO Yahoo download GEB.CL attempt 1/3
+2026-12-01 12:03:29,015 WARNING GEB.CL: repaired 354 inconsistent OHLC sessions (7.99%)
+2026-12-01 12:03:29,841 INFO Completed GEB.CL
+2026-12-01 12:03:30,342 INFO Yahoo download GRUPOAVAL.CL attempt 1/3
+2026-12-01 12:03:30,717 WARNING GRUPOAVAL.CL: repaired 482 inconsistent OHLC sessions (6.93%)
+2026-12-01 12:03:30,740 INFO Excluded GRUPOAVAL.CL by liquidity filter: Illiquid: average monthly daily traded value COP 32,574,498 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:30,740 INFO Yahoo download GRUPOSURA.CL attempt 1/3
+2026-12-01 12:03:31,019 WARNING GRUPOSURA.CL: repaired 453 inconsistent OHLC sessions (6.49%)
+2026-12-01 12:03:32,283 INFO Completed GRUPOSURA.CL
+2026-12-01 12:03:32,783 INFO Yahoo download GRUBOLIVAR.CL attempt 1/3
+2026-12-01 12:03:33,110 WARNING GRUBOLIVAR.CL: repaired 669 inconsistent OHLC sessions (10.20%)
+2026-12-01 12:03:33,132 INFO Excluded GRUBOLIVAR.CL by liquidity filter: Illiquid: average monthly daily traded value COP 274,765,171 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:33,133 INFO Yahoo download PROMIGAS.CL attempt 1/3
+2026-12-01 12:03:33,422 WARNING PROMIGAS.CL: repaired 686 inconsistent OHLC sessions (9.85%)
+2026-12-01 12:03:34,662 INFO Completed PROMIGAS.CL
+2026-12-01 12:03:35,162 INFO Yahoo download TERPEL.CL attempt 1/3
+2026-12-01 12:03:35,372 WARNING TERPEL.CL: repaired 253 inconsistent OHLC sessions (7.99%)
+2026-12-01 12:03:35,974 INFO Completed TERPEL.CL
+2026-12-01 12:03:36,474 INFO Yahoo download ENKA.CL attempt 1/3
+2026-12-01 12:03:36,678 WARNING ENKA.CL: repaired 506 inconsistent OHLC sessions (10.20%)
+2026-12-01 12:03:36,696 INFO Excluded ENKA.CL by liquidity filter: Illiquid: average monthly daily traded value COP 39,969,989 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:36,696 INFO Yahoo download ETB.CL attempt 1/3
+2026-12-01 12:03:36,932 WARNING ETB.CL: repaired 277 inconsistent OHLC sessions (4.60%)
+2026-12-01 12:03:36,953 INFO Excluded ETB.CL by liquidity filter: Illiquid: average monthly daily traded value COP 113,915,047 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:36,953 INFO Yahoo download PFCIBEST.CL attempt 1/3
+2026-12-01 12:03:37,189 WARNING PFCIBEST.CL: repaired 423 inconsistent OHLC sessions (8.61%)
+2026-12-01 12:03:38,084 INFO Completed PFCIBEST.CL
+2026-12-01 12:03:38,584 INFO Yahoo download PFAVAL.CL attempt 1/3
+2026-12-01 12:03:38,808 WARNING PFAVAL.CL: repaired 285 inconsistent OHLC sessions (7.10%)
+2026-12-01 12:03:39,555 INFO Completed PFAVAL.CL
+2026-12-01 12:03:40,055 INFO Yahoo download PFCEMARGOS.CL attempt 1/3
+2026-12-01 12:03:40,266 WARNING PFCEMARGOS.CL: repaired 142 inconsistent OHLC sessions (4.18%)
+2026-12-01 12:03:40,280 INFO Excluded PFCEMARGOS.CL by liquidity filter: Illiquid: average monthly daily traded value COP 12,806,125 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:40,280 INFO Yahoo download PFCORFICOL.CL attempt 1/3
+2026-12-01 12:03:40,521 WARNING PFCORFICOL.CL: repaired 615 inconsistent OHLC sessions (12.58%)
+2026-12-01 12:03:40,539 INFO Excluded PFCORFICOL.CL by liquidity filter: Illiquid: average monthly daily traded value COP 168,042,216 (minimum 300,000,000); active sessions 98.4% (minimum 70%); months 3
+2026-12-01 12:03:40,539 INFO Yahoo download PFDAVVNDA.CL attempt 1/3
+2026-12-01 12:03:40,749 WARNING PFDAVVNDA.CL: repaired 354 inconsistent OHLC sessions (8.49%)
+2026-12-01 12:03:41,523 INFO Completed PFDAVVNDA.CL
+2026-12-01 12:03:42,023 INFO Yahoo download PFGRUPOARG.CL attempt 1/3
+2026-12-01 12:03:42,231 WARNING PFGRUPOARG.CL: repaired 294 inconsistent OHLC sessions (7.87%)
+2026-12-01 12:03:42,949 INFO Completed PFGRUPOARG.CL
+2026-12-01 12:03:43,449 INFO Yahoo download PFGRUPSURA.CL attempt 1/3
+2026-12-01 12:03:43,655 WARNING PFGRUPSURA.CL: repaired 284 inconsistent OHLC sessions (7.34%)
+2026-12-01 12:03:44,386 INFO Completed PFGRUPSURA.CL
+2026-12-01 12:03:44,913 INFO Liquidity exclusions: 9
+2026-12-01 12:03:44,913 INFO Rankings saved to reports/colombia_three_rankings
